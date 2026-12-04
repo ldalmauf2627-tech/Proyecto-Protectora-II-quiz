@@ -24,7 +24,7 @@ public class Main {
     }
 
     /**
-     * Pregunta al usuario si desea jugar otra partida o salir del programa.
+     * Pregunta al usuario si desea jugar otra partida o salir del programa...
      */
     private static boolean preguntarJugarDeNuevo(Scanner scanner) {
         while (true) {
